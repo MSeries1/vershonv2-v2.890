@@ -1,0 +1,205 @@
+/* style.css */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --primary-purple: #2a0845;
+    --vibrant-magenta: #c92a7e;
+    --soft-lavender: #e6e6fa;
+    --pink-dark: #5c258d;
+    --teal-gradient: linear-gradient(135deg, #5c258d, #4389a2);
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fcfcfc;
+    margin: 0;
+}
+
+/* --- PÁGINAS DE AUTENTICACIÓN --- */
+.auth-body {
+    background: linear-gradient(to right, var(--primary-purple), var(--vibrant-magenta));
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    display: flex;
+    width: 950px;
+    max-width: 95%;
+    min-height: 550px;
+    background: transparent;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4);
+    overflow: hidden;
+}
+
+.auth-left {
+    width: 50%;
+    background: var(--teal-gradient);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.auth-right {
+    width: 50%;
+    background-color: var(--soft-lavender);
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth-title {
+    color: #000;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 1.8rem;
+}
+
+.auth-input {
+    border-radius: 50px !important;
+    border: none !important;
+    padding: 10px 20px !important;
+    margin-bottom: 12px;
+    background-color: #ffffff !important;
+    font-size: 0.9rem;
+}
+
+.auth-input::placeholder {
+    color: #aaa;
+}
+
+.auth-btn {
+    border-radius: 50px !important;
+    background-color: rgba(92, 37, 141, 0.85) !important;
+    color: #ffffff !important;
+    border: none !important;
+    padding: 10px !important;
+    font-weight: 600;
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.auth-btn:hover {
+    background-color: rgba(92, 37, 141, 1) !important;
+}
+
+.auth-link {
+    color: #8c7b9c;
+    font-size: 0.75rem;
+    text-decoration: none;
+}
+
+/* --- ENCABEZADO Y NAVEGACIÓN --- */
+.navbar-main {
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+.navbar-brand.logo-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: var(--primary-purple);
+}
+.nav-links-custom .nav-link {
+    font-weight: 500;
+    color: #333 !important;
+    margin: 0 5px;
+}
+.nav-links-custom .nav-link.active {
+    color: var(--vibrant-magenta) !important;
+}
+
+.cart-count, .wishlist-count {
+    font-size: 0.6rem;
+}
+
+/* Dropdown del perfil */
+.profile-dropdown-menu {
+    border-radius: 15px;
+    border: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    min-width: 220px;
+}
+.profile-dropdown-menu .dropdown-item {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+.profile-dropdown-menu .dropdown-item i {
+    margin-right: 10px;
+    color: var(--vibrant-magenta);
+}
+
+/* Hero Section */
+.hero-modern {
+    background: var(--teal-gradient);
+    color: #fff;
+    padding: 100px 0;
+    text-align: center;
+}
+.hero-modern h1 {
+    font-weight: 700;
+}
+.btn-hero {
+    background-color: var(--vibrant-magenta);
+    border: none;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+}
+/* ... más estilos para collage, tarjetas, etc. (se pueden añadir según se necesite) */
+/* Efectos hover para los enlaces del navbar */
+.navbar-main .nav-link {
+    position: relative;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+.navbar-main .nav-link:hover {
+    color: var(--vibrant-magenta) !important;
+    transform: translateY(-2px);
+    text-shadow: 0 0 8px rgba(201, 42, 126, 0.4);
+}
+
+/* Badge de carrito y favoritos más vívido */
+.badge.bg-danger {
+    background: linear-gradient(135deg, var(--vibrant-magenta), #ff6b6b) !important;
+    box-shadow: 0 0 6px rgba(201, 42, 126, 0.6);
+}
+
+/* Iconos en navbar con color dinámico */
+.navbar-nav .bi-heart, .navbar-nav .bi-bag, .navbar-nav .bi-bell {
+    transition: color 0.3s;
+}
+.nav-link:hover .bi-heart,
+.nav-link:hover .bi-bag,
+.nav-link:hover .bi-bell {
+    color: var(--vibrant-magenta) !important;
+}
+
+/* Dropdown items con hover */
+.dropdown-item {
+    transition: background 0.2s, color 0.2s;
+}
+.dropdown-item:hover {
+    background-color: rgba(201, 42, 126, 0.1);
+    color: var(--primary-purple);
+}
+.dropdown-item i {
+    color: var(--vibrant-magenta);
+    width: 1.5rem;
+    text-align: center;
+}
+
+/* Footer links hover */
+.footer-link-list a:hover {
+    color: var(--vibrant-magenta) !important;
+    text-shadow: 0 0 4px rgba(201, 42, 126, 0.5);
+}
